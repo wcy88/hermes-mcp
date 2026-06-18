@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+Lib/           # 项目自带的 Python 3.14 嵌入环境
+Scripts/       # 项目自带的 Python 3.14 嵌入环境
+python.exe     # 嵌入式 Python
+pythonw.exe
+*.dll
+*.pyd
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 测试 / 缓存
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Hermes 数据目录（运行时生成，不入库）
+.hermes_data/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+vector_db/
+chroma/
+chroma_db/
+
+# 备份
+backups/
+*.zip
+!tests/v23_bundle_*.zip  # 例外：v23 bundle 仍然允许（如需）
+
+# Python 嵌入环境的辅助目录
+share
+include
+*.1                       # man pages
+
+# 环境变量 / 凭据
+.env
+.env.local
+*.pem
+*.key
+*.token
+gh_token*
+pat*
+
+# 大文件 / 模型
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+*.parquet
+
+# 日志
+*.log
+logs/
+Lib/
+Scripts/
