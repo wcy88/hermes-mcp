@@ -1,0 +1,65 @@
+# Hermes 增强记忆与进化系统 v2.0 配置文件示例
+# 路径：~/.trae/hermes_memory/config.yaml
+# 缺失字段将自动使用默认值
+
+# Embedding 模型
+embed_model: all-MiniLM-L6-v2
+
+# 五级生命周期（小时），permanent 为 null 表示永久
+lifecycle_hours:
+  temporary: 1
+  short_term: 24
+  medium_term: 720        # 30 天
+  long_term: 8760         # 365 天
+  permanent: null
+
+# 重要性评分与衰减
+importance:
+  decay_rate: 0.01        # Ebbinghaus 衰减率
+  boost_per_access: 0.02  # 每次访问加成
+  tag_weights:
+    critical: 0.3
+    permanent: 0.3
+    foundation: 0.3
+    核心: 0.3
+    永久: 0.3
+    架构: 0.3
+    决策: 0.3
+    反思: 0.2
+    reflection: 0.2
+    bug: 0.1
+    fix: 0.1
+
+# 去重阈值
+dedup:
+  exact_hash_match: true
+  semantic_threshold: 0.92   # >= 视为重复
+  near_threshold: 0.75       # [0.75, 0.92) 视为候选
+
+# 检索参数
+retrieval:
+  kg_depth: 2
+  similarity_threshold: 0.5
+  max_related: 3
+
+# 进化参数
+evolution:
+  retrieval_target: 0.8
+  reflection_interval_hours: 24
+  lifecycle_multiplier: 1.0
+
+# 备份
+backup:
+  output_dir: ~/.trae/hermes_memory/backups
+  keep_last_n: 5
+
+# 摘要
+summary:
+  headline_max: 30
+  summary_max: 120
+  long_content_threshold: 500
+
+# 审计
+audit:
+  enabled: true
+  retention_days: 90

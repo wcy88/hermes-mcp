@@ -1,0 +1,11 @@
+# Hermes Memory MCP 依赖
+mcp>=1.0.0
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+networkx>=3.0
+jieba>=0.42.1
+pyyaml>=6.0
+aiofiles>=23.0.0
+
+# 可选：APScheduler（v2.3 nudge 周期调度，无依赖时退化为同步模式）
+APScheduler>=3.10.0

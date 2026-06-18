@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "hermes_memory": {
+      "command": "python",
+      "args": [
+        "REPLACE_WITH_ABSOLUTE_PATH/hermes_memory_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

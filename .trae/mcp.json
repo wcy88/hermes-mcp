@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "hermes_memory": {
+      "command": "C:/Python314/python.exe",
+      "args": [
+        "e:/hermes-project/hermes-mcp/hermes_memory_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
